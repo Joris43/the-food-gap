@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paying more, buying less: Britain's food gap | The food gap</title>
+  <meta name="description" content="Food prices have risen by a third since 2019. A data analysis of what Britain's richest and poorest households buy.">
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Lien pour aller directement à l'article -->
+  <a class="skip-link" href="#article">Skip to the article</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__name" href="#top"><span class="site-header__mark" aria-hidden="true"></span><span class="site-header__logo"><span class="site-header__title">The food gap</span><span class="site-header__tagline">A data story for The Guardian</span></span></a>
+      <nav aria-label="Sections">
+        <ul class="site-nav">
+          <li><a href="#story">The story</a></li>
+          <li><a href="#explore">Explore the data</a></li>
+          <li><a href="#method">Method</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <article id="article" class="container">
+
+      <!-- Zone 1 : titre, chapô et signature -->
+      <header class="article-header">
+        <div class="hero-text">
+          <p class="kicker">Cost of living</p>
+          <h1 class="article-title">Paying more, buying less: how the cost-of-living crisis reshaped Britain's food gap</h1>
+          <p class="standfirst">Food prices have risen by a third since 2019. Every income group now buys less, but the gap between rich and poor households is not closing for the reasons you might hope.</p>
+        </div>
+
+        <p class="byline">By <span class="byline__name">Joris Maurin</span>, <time datetime="2026-11-27">27 November 2026</time>. Data: Defra Family Food survey and ONS.</p>
+      </header>
+
+      <div class="prose" id="story">
+        <p>Britain is paying more for its food and getting less of it. Between 2019-20 and 2024-25, the price of food and soft drinks rose by 32%, according to the Office for National Statistics. At the peak of the crisis, in April 2023, prices were 19.1% higher than a year earlier.</p>
+        <p>Households have not simply absorbed the shock. An analysis of the government's Family Food survey, which tracks what thousands of households buy each week, shows that families at every income level now take home less bread, fish and fruit than before the pandemic. And it reveals a paradox. On some of the most basic measures of a healthy diet, the gap between Britain's richest and poorest households has narrowed. Not because poorer families are eating better, but because richer ones are buying less.</p>
+
+        <h2>Paying more, buying less</h2>
+        <p>On paper, spending has gone up. The poorest fifth of households spent an average of &pound;26.86 per person a week on food and soft drinks for the home in 2024-25, up from &pound;23.53 five years earlier. That is a rise of 14%. But prices rose more than twice as fast. Once inflation is taken into account, the poorest households' real food spending fell by about 10%. The richest fifth saw an almost identical fall, of 12%.</p>
+        <p>What changed is what ends up in the trolley. Since 2019-20, the poorest fifth have cut the amount of bread they buy by 18%, soft drinks by 18% and fish by 16%. They buy 12% fewer chips and other processed potatoes, 9% less fresh fruit and 7% fewer vegetables.</p>
+        <p>Those figures sit alongside other signs of strain. One in ten UK households was food insecure in 2023-24, according to the Department for Work and Pensions' Family Resources Survey, and 3.6% of households had used a food bank in the previous 12 months, up from 3.3% a year earlier.</p>
+        <p>The chart below lets you explore how each food has changed for the richest and poorest households since 2003.</p>
+      </div>
+
+      <!-- Graphique interactif (zones 3 à 9) -->
+      <section class="chart-block" id="explore" aria-labelledby="chart-title">
+
+        <!-- Zone 3 : boutons d'aliment -->
+        <div class="food-picker" role="group" aria-label="Choose a food">
+          <span class="food-picker__label" aria-hidden="true">Choose a food</span>
+          <button type="button" class="pill" data-food="fruit" aria-pressed="true">Fruit</button>
+          <button type="button" class="pill" data-food="veg" aria-pressed="false">Vegetables</button>
+          <button type="button" class="pill" data-food="fish" aria-pressed="false">Fish</button>
+          <button type="button" class="pill" data-food="bread" aria-pressed="false">Bread</button>
+          <button type="button" class="pill" data-food="soft" aria-pressed="false">Soft drinks</button>
+          <button type="button" class="pill" data-food="spend" aria-pressed="false">Real spending (&pound;)</button>
+        </div>
+
+        <!-- Zone 6 : titre du graphique -->
+        <div class="chart-heading" aria-live="polite">
+          <h2 class="chart-title" id="chart-title">Britain's richest households have cut their fruit by 30% since 2003</h2>
+          <p class="chart-subtitle" id="chart-subtitle">Fruit bought per person per week (grams), 3-year average, UK</p>
+        </div>
+
+        <!-- Zone 8 : légende -->
+        <div class="legend" id="legend" role="group" aria-label="Show or hide a line">
+          <button type="button" class="legend__item" data-series="0" aria-pressed="true">
+            <span class="legend__swatch legend__swatch--poorest" aria-hidden="true"></span>Poorest fifth
+          </button>
+          <button type="button" class="legend__item" data-series="1" aria-pressed="true">
+            <span class="legend__swatch legend__swatch--richest" aria-hidden="true"></span>Richest fifth
+          </button>
+          <button type="button" class="legend__item" data-series="2" aria-pressed="false">
+            <span class="legend__swatch legend__swatch--all" aria-hidden="true"></span>All households
+          </button>
+          <span class="legend__key"><span class="legend__swatch legend__swatch--gap" aria-hidden="true"></span>The gap between them</span>
+        </div>
+
+        <div class="chart-layout">
+          <!-- Zone 7 : le graphique -->
+          <figure class="chart-figure">
+            <div class="chart-canvas">
+              <canvas id="food-chart" role="img" aria-label="Line chart of fruit bought per person per week by the poorest and richest fifth of UK households, 2003-04 to 2024-25">
+                Fruit bought per person per week: richest fifth 1,561 g in 2003-04 and 1,091 g in 2024-25; poorest fifth 938 g and 881 g.
+              </canvas>
+            </div>
+          </figure>
+
+          <!-- Zone 9 : panneau de l'année -->
+          <aside class="year-panel" id="year-panel" aria-live="polite" aria-label="Selected year">
+            <p class="year-panel__label">Selected year</p>
+            <p class="year-panel__year" id="panel-year">2024-25</p>
+            <p class="year-panel__row"><span class="tag tag--richest">Richest:</span> <span id="panel-richest">1,091 g</span></p>
+            <p class="year-panel__row"><span class="tag tag--poorest">Poorest:</span> <span id="panel-poorest">881 g</span></p>
+            <p class="year-panel__row" id="panel-gap">Gap: the richest buy 24% more</p>
+            <p class="year-panel__note" id="panel-note">Click a point on the chart to see another year.</p>
+          </aside>
+        </div>
+
+        <!-- Zones 4 et 5 : curseur et bouton Play -->
+        <div class="chart-controls">
+          <label class="chart-controls__label" for="period">Start year</label>
+          <input class="range" id="period" type="range" min="0" max="16" step="1" value="0" aria-describedby="period-output">
+          <output class="chart-controls__output" id="period-output" for="period">2003-04 to 2024-25</output>
+          <button type="button" class="btn-play" id="play">
+            <svg class="btn-play__icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 2 L12 7 L3 12 Z"/></svg>
+            <span id="play-label">Play the story</span>
+          </button>
+        </div>
+
+        <p class="chart-note">How to read it: each line averages two income deciles (poorest fifth: deciles 1 and 2; richest fifth: deciles 9 and 10). The dashed line is the poorest fifth, and the light red area shows the gap between the two groups. Values are 3-year moving averages. Source: Defra, Family Food FYE 2025; ONS consumer price index for food (D7BU).</p>
+      </section>
+
+      <div class="prose">
+        <h2>A gap that closed from the top</h2>
+        <p>Fruit tells the story most clearly. In 2003-04, the richest fifth of households bought 66% more fruit per person than the poorest fifth: 1,561g a week, against 938g. Two decades later, that gap has shrunk to 24%.</p>
+        <p>At first glance, that looks like progress. It is not. The poorest households buy roughly what they did 20 years ago, 881g a week, a fall of 6%. The change has come almost entirely from the top: the richest fifth now buy 1,091g, 30% less than in 2003-04.</p>
+        <p>The survey records what households buy, not why. Part of the fall may reflect richer families eating more meals outside the home, which the household figures do not capture, or changing tastes. What the data does show is that the poorest households had little room to cut. They were already buying the least, and they still are.</p>
+      </div>
+
+
+      <!-- Zone 10 : visuel fixe -->
+      <figure class="static-figure">
+        <img src="img/fruit_gap_visuel_fixe.png" width="1080" height="1350" loading="lazy"
+             alt="Line chart titled Britain's fruit gap is closing. Not in a good way. Fruit bought per person per week, 3-year average: the richest fifth of UK households went from 1,561 g in 2003-04 to 1,091 g in 2024-25, down 30%. The poorest fifth went from 938 g to 881 g, down 6%. The gap between them fell from 66% to 24%: the richest are buying less, the poorest are not buying more.">
+        <figcaption>The fruit gap is closing, but only because the richest are buying less. This chart was also shared on our Instagram account. Source: Defra.</figcaption>
+      </figure>
+
+      <div class="prose">
+        <p>Soft drinks have gone the other way. In 2019-20, the poorest households bought more soft drinks than the richest. Since then, their purchases have fallen by 18%, while the richest fifth's have risen by 7%. The richest now buy 11% more than the poorest, reversing a pattern that held for most of the past two decades.</p>
+
+        <h2>Eating out: the first thing to go</h2>
+        <p>If the weekly shop shows a slow squeeze, eating out shows a sudden shock. In 2020-21, as lockdowns closed restaurants, cafes and pubs, spending on food and soft drinks outside the home fell by 72% for the poorest fifth and by 76% for the richest.</p>
+        <p>The recovery has been uneven. By 2024-25, the poorest households were back to spending what they did before the pandemic, &pound;5.43 a week against &pound;5.44. But restaurant and cafe prices have risen by 30% since 2019-20, so the same amount buys almost a quarter less. The richest fifth still spend almost three times as much, &pound;15.15 a week, yet that is 36% less than before the crisis once those higher prices are taken into account.</p>
+
+        <h2>A narrower gap is not a fairer one</h2>
+        <p>Inequality in what Britain eats has not disappeared. The richest households still buy more fruit, more vegetables and more fish than the poorest, and spend three times as much eating out. What the cost-of-living crisis has done is pull everyone down, and those at the top had further to fall.</p>
+        <blockquote class="pull-quote"><p>A gap that closes because everyone loses is not a sign of progress.</p></blockquote>
+        <p>For the poorest fifth, the past five years have meant paying more for a smaller basket, from a starting point that was already the lowest. The next Family Food release will show whether easing inflation in 2026 has given them any room to recover.</p>
+      </div>
+
+      <!-- Zone 11 : méthode -->
+      <details class="method" id="method">
+        <summary>How we did this analysis</summary>
+        <div class="method__body">
+          <p>The figures come from Defra's Family Food datasets, published in September 2026, which cover household purchases in the UK up to the financial year ending March 2025. Households are split into ten equal groups by equivalised income, which adjusts for household size. The "poorest fifth" combines the two lowest groups and the "richest fifth" the two highest.</p>
+          <p>Because each group is based on a small sample, figures vary from year to year. We therefore use three-year moving averages, except for the eating-out figures, which show single years. Spending on food for the home is adjusted for inflation using the ONS consumer price index for food and non-alcoholic drinks; spending on eating out uses the ONS index for restaurants and cafes. Both are averaged over each survey year. The survey has limits: only 28% of eligible households in Great Britain took part in 2023-24, and households tend to under-report what they buy, especially snacks and meals out.</p>
+        </div>
+      </details>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <h2 class="site-footer__title">Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.gov.uk/government/statistical-data-sets/family-food-datasets">Defra, Family Food datasets</a></li>
+        <li><a href="https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bu/mm23">ONS, CPI index: food and non-alcoholic beverages (D7BU)</a></li>
+        <li><a href="https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7ew/mm23">ONS, CPI index: restaurants and cafes (D7EW)</a></li>
+        <li><a href="https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/may2023/pdf">ONS, Consumer price inflation, May 2023</a></li>
+        <li><a href="https://www.gov.uk/government/statistics/family-resources-survey-financial-year-2023-to-2024/family-resources-survey-financial-year-2023-to-2024">DWP, Family Resources Survey 2023 to 2024</a></li>
+      </ul>
+      <p class="site-footer__credit">Student project by Joris Maurin, made for The Guardian, SAÉ 303, 2026. Not an official Guardian publication.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/animations.js"></script>
+</body>
+</html>
